@@ -1,0 +1,81 @@
+class program {
+    void avanzarNorte() {
+        iterate(14) {
+            move();
+            while (nextToABeeper()) {
+                pickbeeper();
+            }
+        }
+        turnleft();
+        turnleft();
+        turnleft();
+
+        iterate(1) {
+            move();
+        }
+    }
+
+    void avanzarSur() {
+        iterate(14) {
+            move();
+            while (nextToABeeper()) {
+                pickbeeper();
+            }
+        }
+        turnleft();
+        iterate(1) {
+            move();
+        }
+    }
+        void avanzarYDejarBeepers() {
+        
+        iterate(14) {
+            putbeeper();
+            move();
+        }
+
+        while (anyBeepersInBeeperBag()) {
+            putbeeper();
+        }
+    }
+    
+       void girarIzquierda(){
+       turnleft();
+       turnleft();
+       turnleft();
+       }
+
+    program() {
+        avanzarNorte();
+        pickbeeper();
+        girarIzquierda();
+        avanzarSur();
+        turnleft();
+        avanzarNorte();
+        girarIzquierda();
+        avanzarSur();
+        turnleft();
+        avanzarNorte();
+        girarIzquierda();
+        avanzarSur();
+        turnleft();
+        avanzarNorte();
+        girarIzquierda();
+        avanzarSur();
+        turnleft();
+        avanzarNorte();
+        girarIzquierda();
+        avanzarSur();
+        turnleft();
+        avanzarNorte();
+        girarIzquierda();
+        avanzarSur();
+        turnleft();
+        avanzarNorte();
+        girarIzquierda();
+        avanzarSur();
+        turnleft();
+        avanzarYDejarBeepers();
+    }
+}
+

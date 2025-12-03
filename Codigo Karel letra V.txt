@@ -1,0 +1,41 @@
+class program {
+
+	void derecha(){
+	turnleft();
+    turnleft();
+    turnleft();
+    }
+    void escalonA(){
+    derecha(); 
+    move();
+    derecha(); 
+    move();
+    putbeeper();
+    }
+	void escalonB(){
+    move();
+    derecha();
+    move();
+    putbeeper();
+    turnleft();
+    }
+
+    program () {
+        
+        iterate(7){
+        move();
+        }
+        putbeeper();
+        escalonA();
+        iterate(6){
+        turnleft();
+        turnleft();
+        escalonA();
+        }
+        turnleft();
+        turnleft();
+        iterate(7){
+        escalonB();
+        }
+    }
+}
